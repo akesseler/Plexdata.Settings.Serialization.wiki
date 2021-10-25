@@ -1,1 +1,12 @@
-Welcome to the Plexdata.Settings.Serialization wiki!
+# Plexdata Settings Serialization
+
+<p>The <em>Plexdata Settings Serialization</em> represents an alternative to the standard settings serialization mechanism.</p><p>Main feature of this library is that users are able to define the path as well as the extension of their settings file.</p><p>As extension to the standard settings handling, this library allows to put the settings into the directory of the executable. This is very interesting for so called <em>Portable Apps</em>, which usually manage all their data within one and the same directory.</p><p>Another feature of this library is the possibility to control the format of the settings file. At the moment, reading and writing of settings files in JSON format as well as in XML format is supported. Other formats like for example <em>old-school</em> INI files may follow in a later version.</p><p><strong>Framework</strong></p><p>Current target framework of this library is the <em>.NET Standard v2.0</em>.</p><p><strong>License</strong></p><p>The software has been published under the terms of <a target="_blank" href="http://www.plexdata.de/licenses/mit.html">MIT License</a>.</p>
+
+
+## Namespaces
+&nbsp;<table><tr><th>Namespace</th><th>Description</th></tr><tr><td><a href="a6f0587b-6e2c-8177-d9ef-a17e17fd05fd">Plexdata.Utilities.Settings</a></td><td>
+The <a href="a6f0587b-6e2c-8177-d9ef-a17e17fd05fd">Plexdata.Utilities.Settings</a> namespace contains all public classes and enumerations supported by the <em>Plexdata Settings Serialization</em>.</td></tr><tr><td><a href="be8aa7ae-51b3-869a-0efd-d28c1c1c9e04">Plexdata.Utilities.Settings.Extensions</a></td><td>
+The <a href="be8aa7ae-51b3-869a-0efd-d28c1c1c9e04">Plexdata.Utilities.Settings.Extensions</a> namespace contains all internal extension classes.</td></tr><tr><td><a href="874e3dfc-bf09-4d81-556c-bbf824ea231f">Plexdata.Utilities.Settings.Helpers</a></td><td>
+The <a href="874e3dfc-bf09-4d81-556c-bbf824ea231f">Plexdata.Utilities.Settings.Helpers</a> namespace contains all internal helper classes.</td></tr><tr><td><a href="a8dad0dc-2890-4059-d1ac-a6a0fd18be7a">Plexdata.Utilities.Settings.Options</a></td><td>
+The <a href="a8dad0dc-2890-4059-d1ac-a6a0fd18be7a">Plexdata.Utilities.Settings.Options</a> namespace contains all internal option classes.</td></tr><tr><td><a href="e7b549b1-1274-08e0-1e3b-2ee7cbe67fb3">Plexdata.Utilities.Settings.Processing</a></td><td>
+The <a href="e7b549b1-1274-08e0-1e3b-2ee7cbe67fb3">Plexdata.Utilities.Settings.Processing</a> namespace contains all internal processing classes.</td></tr></table>&nbsp;
